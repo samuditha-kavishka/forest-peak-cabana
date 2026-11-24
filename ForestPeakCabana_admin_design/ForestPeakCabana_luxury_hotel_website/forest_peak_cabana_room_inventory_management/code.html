@@ -1,0 +1,1062 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary-container": "#e7e2d9", "primary": "#032517", "surface-variant": "#e2e2e2", "outline": "#727973", "primary-fixed": "#c7ebd4", "surface-dim": "#dadada", "on-surface-variant": "#424843", "error-container": "#ffdad6", "surface-bright": "#f9f9f9", "secondary": "#615e57", "on-background": "#1a1c1c", "on-secondary-fixed": "#1d1b16", "on-tertiary-container": "#bf9574", "surface-container-low": "#f3f3f4", "inverse-surface": "#2f3131", "tertiary": "#321903", "secondary-fixed-dim": "#cbc6bd", "tertiary-fixed-dim": "#ebbd9b", "on-error-container": "#93000a", "surface-tint": "#456553", "on-primary": "#ffffff", "on-primary-fixed-variant": "#2d4d3c", "on-secondary-fixed-variant": "#494640", "outline-variant": "#c1c8c2", "error": "#ba1a1a", "on-secondary-container": "#67645d", "on-primary-fixed": "#002113", "on-primary-container": "#83a590", "primary-container": "#1b3b2b", "surface": "#f9f9f9", "inverse-primary": "#abcfb8", "surface-container-high": "#e8e8e8", "surface-container-lowest": "#ffffff", "surface-container-highest": "#e2e2e2", "tertiary-container": "#4b2e15", "background": "#f9f9f9", "on-tertiary": "#ffffff", "primary-fixed-dim": "#abcfb8", "surface-container": "#eeeeee", "on-error": "#ffffff", "on-tertiary-fixed": "#2d1602", "inverse-on-surface": "#f0f1f1", "on-surface": "#1a1c1c", "secondary-fixed": "#e7e2d9", "on-tertiary-fixed-variant": "#604025", "tertiary-fixed": "#ffdcc3", "on-secondary": "#ffffff" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "space-xl": "2.5rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "gutter": "1.5rem", "margin": "1.5rem", "space-md": "1rem" }, "fontFamily": { "label-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "title-lg": ["Plus Jakarta Sans"], "headline-md": ["Playfair Display"], "body-lg": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"], "headline-lg": ["Playfair Display"], "display-lg": ["Playfair Display"], "headline-lg-mobile": ["Playfair Display"], "body-sm": ["Plus Jakarta Sans"], "display-lg-mobile": ["Playfair Display"], "label-lg": ["Plus Jakarta Sans"], "headline-sm": ["Playfair Display"] }, "fontSize": { "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600"}], "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}], "title-lg": ["18px", {"lineHeight": "26px", "fontWeight": "600"}], "headline-md": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500"}], "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}], "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}], "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500"}], "display-lg": ["56px", {"lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "500"}], "headline-lg-mobile": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500"}], "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}], "display-lg-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "500"}], "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600"}], "headline-sm": ["22px", {"lineHeight": "30px", "fontWeight": "500"}] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-low z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col h-full"><div class="h-20 px-space-lg flex items-center gap-3 bg-surface-container-lowest/60"><div class="w-10 h-10 rounded-xl bg-primary-container flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-[22px]">forest</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">Forest Peak</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Cabana Management</span></div></div><div class="flex-1 overflow-y-auto px-space-md py-space-md space-y-space-md"><div class="space-y-1"><div class="px-space-sm py-1 font-label-sm text-label-sm text-secondary uppercase tracking-widest">Dashboard</div><nav class="space-y-1"><a class="flex items-center gap-3 px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="overview" href="#"><span class="material-symbols-outlined text-[20px] text-secondary flex-shrink-0">space_dashboard</span><span class="leading-none">Overview</span></a><a class="flex items-center gap-3 px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="analytics-&amp;-velocity" href="#"><span class="material-symbols-outlined text-[20px] text-secondary flex-shrink-0">monitoring</span><span class="leading-none">Analytics &amp; Velocity</span></a></nav></div><div class="space-y-1"><div class="px-space-sm py-1 font-label-sm text-label-sm text-secondary uppercase tracking-widest">Management</div><nav class="space-y-1"><a aria-current="page" class="flex items-center gap-3 px-space-sm py-2 transition-all bg-primary-container text-on-primary font-title-md rounded-xl shadow-sm" data-path="room-&amp;-cabana-management" href="#"><span class="material-symbols-outlined text-[20px] text-primary-fixed flex-shrink-0">cabin</span><span class="leading-none">Cabana Inventory</span></a><a class="flex items-center gap-3 px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="booking-management" href="#"><span class="material-symbols-outlined text-[20px] text-secondary flex-shrink-0">calendar_month</span><span class="leading-none">Reservations</span></a><a class="flex items-center gap-3 px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="customer-management" href="#"><span class="material-symbols-outlined text-[20px] text-secondary flex-shrink-0">group</span><span class="leading-none">Guest Directory</span></a><a class="flex items-center gap-3 px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="payment-&amp;-transactions" href="#"><span class="material-symbols-outlined text-[20px] text-secondary flex-shrink-0">payments</span><span class="leading-none">Financials</span></a><a class="flex items-center gap-3 px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="staff-&amp;-housekeeping" href="#"><span class="material-symbols-outlined text-[20px] text-secondary flex-shrink-0">cleaning_services</span><span class="leading-none">Housekeeping</span></a></nav></div><div class="space-y-1"><div class="px-space-sm py-1 font-label-sm text-label-sm text-secondary uppercase tracking-widest">Content &amp; Hospitality</div><nav class="space-y-1"><a class="flex items-center gap-3 px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="facilities-management" href="#"><span class="material-symbols-outlined text-[20px] text-secondary flex-shrink-0">pool</span><span class="leading-none">Facilities</span></a><a class="flex items-center gap-3 px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="gallery-management" href="#"><span class="material-symbols-outlined text-[20px] text-secondary flex-shrink-0">photo_library</span><span class="leading-none">Resort Gallery</span></a><a class="flex items-center gap-3 px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="guest-reviews-&amp;-moderation" href="#"><span class="material-symbols-outlined text-[20px] text-secondary flex-shrink-0">reviews</span><span class="leading-none">Guest Reviews</span></a></nav></div><div class="space-y-1"><div class="px-space-sm py-1 font-label-sm text-label-sm text-secondary uppercase tracking-widest">System</div><nav class="space-y-1"><a class="flex items-center gap-3 px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="reports-&amp;-exports" href="#"><span class="material-symbols-outlined text-[20px] text-secondary flex-shrink-0">description</span><span class="leading-none">Reports &amp; Exports</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="notifications" href="#"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-[20px] text-secondary flex-shrink-0">notifications</span><span class="leading-none">Notifications</span></div><span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">5</span></a><a class="flex items-center gap-3 px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px] text-secondary flex-shrink-0">settings</span><span class="leading-none">Settings</span></a></nav></div></div><div class="p-space-md bg-surface-container-lowest/80 mx-space-md mb-space-md rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center justify-between mb-3"><div class="flex items-center gap-3"><div class="relative"><div class="w-9 h-9 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-primary-fixed-dim ring-2 ring-surface-container-lowest"></span></div><div class="flex flex-col"><span class="font-title-md text-title-md text-on-surface leading-tight">Elena Vance</span><span class="font-label-sm text-label-sm text-secondary">General Manager</span></div></div><a class="text-on-surface-variant hover:text-error transition-colors" href="#" title="Sign Out"><span class="material-symbols-outlined text-[20px]">logout</span></a></div></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-20 bg-surface/90 backdrop-blur-xl z-40 px-space-lg flex items-center justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center gap-4 flex-1 max-w-xl"><div class="relative w-full flex items-center"><span class="material-symbols-outlined absolute left-3 text-secondary text-[20px]">search</span><input class="w-full pl-10 pr-12 py-2 bg-surface-container-lowest rounded-xl text-on-surface placeholder:text-secondary font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary shadow-[0_1px_8px_rgba(0,0,0,0.04)]" placeholder="Search bookings, rooms, guests, transactions..." type="text"><span class="absolute right-3 px-1.5 py-0.5 rounded bg-surface-container text-secondary font-label-sm text-label-sm">⌘K</span></div></div><div class="flex items-center gap-4"><div class="hidden xl:flex items-center gap-2 px-space-md py-1.5 rounded-full bg-secondary-container text-on-secondary-container"><span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span><span class="font-label-sm text-label-sm font-semibold">Resort Occupancy: 87.5% (28/32 Cabanas)</span></div><button class="flex items-center gap-2 px-space-md py-2 bg-primary-container text-on-primary rounded-xl font-label-lg text-label-lg hover:bg-primary transition-all shadow-[0_1px_8px_rgba(27,59,43,0.08)]" type="button"><span class="material-symbols-outlined text-[18px]">add</span><span>New Booking</span></button><button class="relative w-10 h-10 rounded-xl bg-surface-container-lowest flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors shadow-[0_1px_8px_rgba(0,0,0,0.04)]" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-tertiary-container text-on-tertiary font-label-sm text-[10px] flex items-center justify-center">3</span></button><div class="flex items-center gap-3 pl-2"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden md:flex flex-col text-left"><span class="font-label-lg text-label-lg text-on-surface">Elena V.</span><span class="font-label-sm text-label-sm text-primary-fixed-variant font-medium">Active</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Command & Action Bar -->
+<div class="px-space-lg py-space-lg bg-surface-container-lowest shadow-sm">
+<div class="max-w-[1440px] mx-auto flex flex-col gap-6">
+<!-- Editorial Header Section -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+<div class="flex flex-col">
+<div class="flex items-center gap-2 mb-2">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Resort Operations • Live Matrix</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">Cabana &amp; Room Inventory</h1>
+<p class="font-body-md text-body-md text-secondary mt-1 max-w-2xl">
+            Manage room tiers, nightly yields, physical turn-down states, and individual pavilion facilities with real-time housekeeping sync.
+          </p>
+</div>
+<!-- Global Action Group -->
+<div class="flex flex-wrap items-center gap-3">
+<button class="flex items-center gap-2 px-space-md py-2.5 rounded-xl bg-secondary-container text-on-secondary-fixed font-label-lg text-label-lg hover:bg-secondary-fixed-dim transition-all shadow-sm" id="openBulkUpdateBtn">
+<span class="material-symbols-outlined text-[18px]">rule</span>
+<span>Bulk Status Update</span>
+</button>
+<button class="flex items-center gap-2 px-space-md py-2.5 rounded-xl bg-surface-container-high text-on-surface font-label-lg text-label-lg hover:bg-surface-variant transition-all shadow-sm" id="scrollToTiersBtn">
+<span class="material-symbols-outlined text-[18px]">price_change</span>
+<span>Categories &amp; Surge Rates</span>
+</button>
+<button class="flex items-center gap-2 px-space-lg py-2.5 rounded-xl bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-all shadow-md" id="openDrawerBtn">
+<span class="material-symbols-outlined text-[20px]">add</span>
+<span>Add New Room</span>
+</button>
+</div>
+</div>
+<!-- Quick Metrics Strip -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 pt-2">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Active Inventory</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-md text-headline-md text-primary">32</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Pavilions Total</span>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-primary-fixed/20 flex flex-col justify-between">
+<span class="font-label-sm text-label-sm text-on-primary-fixed-variant uppercase">Ready for Check-in</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-md text-headline-md text-primary-container">2</span>
+<span class="font-label-sm text-label-sm text-on-primary-fixed-variant">Instant Bookable</span>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Occupancy Rate</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-md text-headline-md text-primary">87.5%</span>
+<span class="font-label-sm text-label-sm text-secondary">28 in-house</span>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Under Turnover / Maint</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-md text-headline-md text-tertiary-container">2</span>
+<span class="font-label-sm text-label-sm text-tertiary-container">Blocked Slots</span>
+</div>
+</div>
+</div>
+<!-- Dynamic Filters & Live Search -->
+<div class="flex flex-col gap-3 pt-2">
+<!-- Category Filters -->
+<div class="flex flex-wrap items-center gap-2">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider mr-2">Category:</span>
+<button class="px-3.5 py-1.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm transition-all shadow-sm">All (32)</button>
+<button class="px-3.5 py-1.5 rounded-full bg-secondary-container text-on-secondary-container hover:bg-secondary-fixed-dim font-label-sm text-label-sm transition-all">Oceanfront Pool (8)</button>
+<button class="px-3.5 py-1.5 rounded-full bg-secondary-container text-on-secondary-container hover:bg-secondary-fixed-dim font-label-sm text-label-sm transition-all">Botanical Pavilions (10)</button>
+<button class="px-3.5 py-1.5 rounded-full bg-secondary-container text-on-secondary-container hover:bg-secondary-fixed-dim font-label-sm text-label-sm transition-all">Lagoon Overwater (6)</button>
+<button class="px-3.5 py-1.5 rounded-full bg-secondary-container text-on-secondary-container hover:bg-secondary-fixed-dim font-label-sm text-label-sm transition-all">Cliffside Suites (4)</button>
+<button class="px-3.5 py-1.5 rounded-full bg-secondary-container text-on-secondary-container hover:bg-secondary-fixed-dim font-label-sm text-label-sm transition-all">Treetop Lofts (4)</button>
+</div>
+<!-- Status Filter & Search Strip -->
+<div class="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-3 pt-1">
+<div class="flex flex-wrap items-center gap-2">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider mr-2">Status:</span>
+<span class="px-3 py-1 rounded-full bg-primary-fixed-dim text-on-primary-fixed font-label-sm text-label-sm flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span> Available (2)
+            </span>
+<span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Occupied (28)
+            </span>
+<span class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span> Maintenance (2)
+            </span>
+<span class="px-3 py-1 rounded-full bg-surface-container-low text-secondary font-label-sm text-label-sm">
+              Turnover Queue (0)
+            </span>
+</div>
+<div class="flex items-center gap-3">
+<div class="relative w-full lg:w-72">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-secondary text-[18px]">search</span>
+<input class="w-full pl-9 pr-3 py-2 bg-surface-container-low rounded-xl text-on-surface placeholder:text-secondary font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary" placeholder="Filter cabana # or guest..." type="text">
+</div>
+<div class="flex items-center bg-surface-container-low p-1 rounded-xl">
+<button class="p-1.5 rounded-lg bg-surface-container-lowest text-primary shadow-sm" title="Bento Grid View">
+<span class="material-symbols-outlined text-[18px]">grid_view</span>
+</button>
+<button class="p-1.5 rounded-lg text-secondary hover:text-on-surface" title="List View">
+<span class="material-symbols-outlined text-[18px]">view_list</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Content Grid Canvas -->
+<div class="px-space-lg py-space-xl max-w-[1440px] mx-auto w-full flex flex-col gap-10">
+<!-- Section Heading & Real-Time Sync Indicator -->
+<div class="flex items-center justify-between">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-primary">Live Inventory &amp; Pavilion Matrix</h2>
+<p class="font-body-sm text-body-sm text-secondary">Real-time telemetries, current guest occupancies, and turn-down status.</p>
+</div>
+<div class="hidden sm:flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="w-2 h-2 rounded-full bg-emerald-600 animate-ping"></span>
+<span>Housekeeping Sync: 42s ago</span>
+</div>
+</div>
+<!-- Live Room Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+<!-- Card 1: Cabana #04 Oceanfront -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all overflow-hidden flex flex-col group">
+<div class="relative h-56 w-full overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Luxurious open-air beachfront cabana overlooking azure ocean waves with dark teak timber frames, private infinity plunge pool, white sheer curtains drifting in a gentle tropical breeze, surrounded by lush palms in morning soft sunlight." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAZHX4fKvmgdYrf2WEoAgO7vqHRrFTHWM6TQtOUbfRfn6dhFrGIKaobATyc_T8mKiEkGn7D8PEvrYNhL4JR3ntSPZKjb7Mf37VIFFOo3S6_uEu419ruXlMTiGsVkiKHBBdlaXvmuPWYom2XJqbupnI0q7ruTVv3-TGCiwStDXk293pt8NIXngGI2fhSB5GVsmULEgCzkwn0LTIoJB8yxxfJU7IiYchsMOaNr92s5Aw')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+<div class="absolute top-3 left-3 flex items-center gap-2">
+<span class="px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md font-label-sm text-label-sm text-primary font-bold shadow-sm">
+              #04
+            </span>
+<span class="px-3 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm">
+              Oceanfront Pool Cabana
+            </span>
+</div>
+<div class="absolute top-3 right-3">
+<span class="px-3 py-1 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm flex items-center gap-1.5 shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-white"></span> Occupied
+            </span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 text-white flex justify-between items-end">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-surface-variant/90">Current Guest</span>
+<p class="font-title-md text-title-md font-semibold drop-shadow-sm">Elena Vance (Folio #4829)</p>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-surface-variant/90">Until Oct 29</span>
+<p class="font-label-sm text-label-sm text-primary-fixed font-medium">3 Nights Left</p>
+</div>
+</div>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between gap-4">
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">$680</span>
+<span class="font-label-sm text-label-sm text-secondary">/ night</span>
+</div>
+<div class="flex items-center gap-3 text-secondary font-label-sm text-label-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">group</span> 2 Guests</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">square_foot</span> 85 m²</span>
+</div>
+</div>
+<!-- Tags -->
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px]">Plunge Pool</span>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px]">Teak Sun Deck</span>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px]">Coral Reef View</span>
+</div>
+<!-- Housekeeping Status Bar -->
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[18px]">check_circle</span>
+<span class="font-label-sm text-label-sm text-on-surface">Housekeeping: Clean</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">Passed 09:30 AM</span>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<button class="flex-1 py-2 rounded-xl bg-surface-container-high text-on-surface hover:bg-surface-variant font-label-sm text-label-sm transition-colors">Edit Room</button>
+<button class="flex-1 py-2 rounded-xl bg-surface-container-high text-on-surface hover:bg-surface-variant font-label-sm text-label-sm transition-colors">Reassign</button>
+<button class="px-3 py-2 rounded-xl bg-primary-container text-on-primary hover:bg-primary font-label-sm text-label-sm transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">receipt_long</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 2: Cabana #09 Botanical Garden -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all overflow-hidden flex flex-col group">
+<div class="relative h-56 w-full overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Sunlit tropical garden villa framed by lush blooming frangipani blossoms, monsteras, an outdoor terrazzo stone soaking tub nestled into private natural timber decking under shaded canopy." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBRypPvSX_19a947Zw2ybJSwS4-umwJoZ9sOk87iaZVkFRn5U9jItpoveh8-j9PAvfAo2jQt_i5XlD9zXW4gtwzdRxaiDNnhyb9FetChHfyUxHHpkLwVMc-8YUqb0AGcgrtJotIEyL8mUpNquLpjFTJ7isG7H-qBjIirHiq7YKdHQK9bGHMjQvpVLL80vYHmkp0fpfyE2fV4qCWrct-7HntbcCef_vAHXWndncmRNg')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+<div class="absolute top-3 left-3 flex items-center gap-2">
+<span class="px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md font-label-sm text-label-sm text-primary font-bold shadow-sm">
+              #09
+            </span>
+<span class="px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-primary font-label-sm text-label-sm">
+              Botanical Pavilion
+            </span>
+</div>
+<div class="absolute top-3 right-3">
+<span class="px-3 py-1 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm flex items-center gap-1.5 shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-white"></span> Occupied
+            </span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 text-white flex justify-between items-end">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-surface-variant/90">Current Guest</span>
+<p class="font-title-md text-title-md font-semibold drop-shadow-sm">Henrik Lindqvist</p>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-surface-variant/90">Departs Tomorrow</span>
+<p class="font-label-sm text-label-sm text-secondary-fixed font-medium">Late Check-out Req</p>
+</div>
+</div>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between gap-4">
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">$490</span>
+<span class="font-label-sm text-label-sm text-secondary">/ night</span>
+</div>
+<div class="flex items-center gap-3 text-secondary font-label-sm text-label-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">group</span> 3 Guests</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">square_foot</span> 72 m²</span>
+</div>
+</div>
+<!-- Tags -->
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px]">Private Soaking Tub</span>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px]">Frangipani Garden</span>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px]">Rain Shower</span>
+</div>
+<!-- Housekeeping Status Bar -->
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[18px]">verified</span>
+<span class="font-label-sm text-label-sm text-on-surface">Housekeeping: Inspected</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">Supervisor Cleared</span>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<button class="flex-1 py-2 rounded-xl bg-surface-container-high text-on-surface hover:bg-surface-variant font-label-sm text-label-sm transition-colors">Edit Room</button>
+<button class="flex-1 py-2 rounded-xl bg-surface-container-high text-on-surface hover:bg-surface-variant font-label-sm text-label-sm transition-colors">Reassign</button>
+<button class="px-3 py-2 rounded-xl bg-primary-container text-on-primary hover:bg-primary font-label-sm text-label-sm transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">receipt_long</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 3: Cabana #02 Lagoon Overwater Villa (AVAILABLE) -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all overflow-hidden flex flex-col group">
+<div class="relative h-56 w-full overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Stilt-supported luxury overwater lagoon bungalow suspended over emerald crystal-clear water with glass floor viewing panel, thatched cedar roof, wooden catwalk and calm tropical tranquility." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC8G5G63rlsqBrNsu_Wbb1s0ZWcyMGlDUOOqA4Lhs9Y7OKl3LGVd8Dlqc9RrNmLIXdBBVqIoyRFaSz-YFAewBOWVw7Y0KKPlkhfytADxPMQ5Ky8vWBRM0B-M93wU9qc66AgzL_mDmCDiOPa-mXQd1NNz841I5ZxHfR8sMEUgV_xU-4er7cJrAlr9M2M9NuA6YCivGxIonyj5L21-LnAzwRwEEI-Ts7Td0aeIR9hB4o')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+<div class="absolute top-3 left-3 flex items-center gap-2">
+<span class="px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md font-label-sm text-label-sm text-primary font-bold shadow-sm">
+              #02
+            </span>
+<span class="px-3 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm">
+              Lagoon Overwater Villa
+            </span>
+</div>
+<div class="absolute top-3 right-3">
+<span class="px-3 py-1 rounded-full bg-primary-fixed-dim text-on-primary-fixed font-label-sm text-label-sm flex items-center gap-1.5 shadow-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-primary"></span> Available Clean
+            </span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 text-white flex justify-between items-end">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-surface-variant/80">Turn Status</span>
+<p class="font-title-md text-title-md font-semibold drop-shadow-sm">Ready for Immediate Guest</p>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-primary-fixed font-semibold">VIP Prepared</span>
+</div>
+</div>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between gap-4">
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">$890</span>
+<span class="font-label-sm text-label-sm text-secondary">/ night</span>
+</div>
+<div class="flex items-center gap-3 text-secondary font-label-sm text-label-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">group</span> 2 Guests</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">square_foot</span> 110 m²</span>
+</div>
+</div>
+<!-- Tags -->
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px]">Glass Floor Vista</span>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px]">Direct Lagoon Access</span>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px]">King Canopy Bed</span>
+</div>
+<!-- Yield Switcher -->
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface">Dynamic Yield Rate Override</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox">
+<div class="w-9 h-5 bg-secondary-fixed-dim peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<button class="flex-1 py-2.5 rounded-xl bg-primary-container text-on-primary hover:bg-primary font-label-lg text-label-lg transition-colors flex items-center justify-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-[18px]">key</span>
+<span>Instant Assign</span>
+</button>
+<button class="px-3.5 py-2.5 rounded-xl bg-surface-container-high text-on-surface hover:bg-surface-variant font-label-sm text-label-sm transition-colors">
+              Edit
+            </button>
+</div>
+</div>
+</div>
+<!-- Card 4: Cabana #12 Cliffside Suite (SCHEDULED) -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all overflow-hidden flex flex-col group">
+<div class="relative h-56 w-full overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Breathtaking architectural cliffside villa perched over jagged ocean cliffs, panoramic sunset horizon view, outdoor wooden pavilion, dramatic natural rock face aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuByjLNumCWVTzDRA9Zr_HQyraudrmMppEHjgcaAXQ403U7_pCfFQq6yo-RtAIHBqi60Hkh9tjmA_uYKPgUHPEPjOZqJkHorx4oDCRlwJOaY4BHVnmT-sTTHntVmeYi7YJTdCYP2lIdpLtGz0nZaXfpThFrDPnwIiXWbxVbDePChacJ5v9C-fZ1Q9CcBt6RN6jh67fNoL_z-2wCMm1uA4AKijNpzOCAM0hlKHYVcu_k')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+<div class="absolute top-3 left-3 flex items-center gap-2">
+<span class="px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md font-label-sm text-label-sm text-primary font-bold shadow-sm">
+              #12
+            </span>
+<span class="px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-primary font-label-sm text-label-sm">
+              Cliffside Suite
+            </span>
+</div>
+<div class="absolute top-3 right-3">
+<span class="px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm flex items-center gap-1.5 shadow-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span> Turnover Scheduled
+            </span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 text-white flex justify-between items-end">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-surface-variant/90">Housekeeping Slot</span>
+<p class="font-title-md text-title-md font-semibold drop-shadow-sm">Slot: 2:00 PM - 2:45 PM</p>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-surface-variant/80">Arrival at 4:30 PM</span>
+</div>
+</div>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between gap-4">
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">$650</span>
+<span class="font-label-sm text-label-sm text-secondary">/ night</span>
+</div>
+<div class="flex items-center gap-3 text-secondary font-label-sm text-label-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">group</span> 4 Guests</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">square_foot</span> 95 m²</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px]">Cliff Edge Lounge</span>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px]">Sunset Vista</span>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px]">Espresso Bar</span>
+</div>
+<!-- Housekeeping Scheduled Alert -->
+<div class="p-2.5 rounded-lg bg-tertiary-fixed/30 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary-container text-[18px]">cleaning_services</span>
+<span class="font-label-sm text-label-sm text-on-tertiary-fixed">Team Alpha (2 Staff)</span>
+</div>
+<button class="font-label-sm text-label-sm text-tertiary-container hover:underline font-semibold">Fast Track</button>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<button class="flex-1 py-2 rounded-xl bg-surface-container-high text-on-surface hover:bg-surface-variant font-label-sm text-label-sm transition-colors">Edit Room</button>
+<button class="flex-1 py-2 rounded-xl bg-surface-container-high text-on-surface hover:bg-surface-variant font-label-sm text-label-sm transition-colors">Log Status</button>
+<button class="px-3 py-2 rounded-xl bg-primary-container text-on-primary hover:bg-primary font-label-sm text-label-sm transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 5: Cabana #07 Treetop Canopy Loft -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all overflow-hidden flex flex-col group">
+<div class="relative h-56 w-full overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="High canopy luxury wooden treehouse loft nestled between gigantic banyan branches, bamboo architecture, spiral staircase, panoramic jungle canopy view in dusk mist." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBcYJcry4cdRjSvd47RJLmsoM09XI64frryMSuPmjwcaacfd4Si2-nX82fQV9IrUAs4Y10JVETIlrLTIJYE5FB_8oxTKQsnT--fB4SqDMo5yvGkznPoxWFrGH2IOLMHwXgCw61GLav9mYYB3W-nEgBk74hek79cs0RXkXtZviS-gDXRLKMZJ2CQPptQxrphUcxPvGv0F_tP0odGYhMPOId98aOrZXqqFPHuGcSgVnA')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+<div class="absolute top-3 left-3 flex items-center gap-2">
+<span class="px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md font-label-sm text-label-sm text-primary font-bold shadow-sm">
+              #07
+            </span>
+<span class="px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-primary font-label-sm text-label-sm">
+              Treetop Loft
+            </span>
+</div>
+<div class="absolute top-3 right-3">
+<span class="px-3 py-1 rounded-full bg-primary-fixed-dim text-on-primary-fixed font-label-sm text-label-sm flex items-center gap-1.5 shadow-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-primary"></span> Available Ready
+            </span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 text-white flex justify-between items-end">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-surface-variant/80">Canopy Level</span>
+<p class="font-title-md text-title-md font-semibold drop-shadow-sm">Treehouse B2 Level</p>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-primary-fixed font-semibold">Ready for Check-in</span>
+</div>
+</div>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between gap-4">
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">$390</span>
+<span class="font-label-sm text-label-sm text-secondary">/ night</span>
+</div>
+<div class="flex items-center gap-3 text-secondary font-label-sm text-label-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">group</span> 2 Guests</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">square_foot</span> 60 m²</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px]">Suspended Hammock</span>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px]">Outdoor Rain Shower</span>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px]">Star Observation</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[18px]">done_all</span>
+<span class="font-label-sm text-label-sm text-on-surface">Inspected &amp; Keycard Ready</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">Lock #702</span>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<button class="flex-1 py-2.5 rounded-xl bg-primary-container text-on-primary hover:bg-primary font-label-lg text-label-lg transition-colors flex items-center justify-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-[18px]">key</span>
+<span>Instant Assign</span>
+</button>
+<button class="px-3.5 py-2.5 rounded-xl bg-surface-container-high text-on-surface hover:bg-surface-variant font-label-sm text-label-sm transition-colors">
+              Edit
+            </button>
+</div>
+</div>
+</div>
+<!-- Card 6: Cabana #15 Royal Sanctuary Residence -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all overflow-hidden flex flex-col group">
+<div class="relative h-56 w-full overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Vast private sanctuary royal residence with double pavilion layout, reflective lotus pond, 15-meter private pool, dark teak sunloungers and towering coconut palms in golden hour light." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCfr4msimKG3P5an4_LSOymSGPM1zfobR18-zaVxSulrO-m3G8HGhUtY15_l7iZr-asWj8tLfPPTgDDeDGn5B01teMU9U3ZQYHc5tn-1n4ypZYDAykNTGiZqzPdLqKjJXQgGkqxgmaG5PG36qOOo5vpLmdA8Ilxzh8_ZDxR6_k7epJj74ALkJ7QUsHJceUQLS_GSefIjBTF0OZB1oST8b5W26bzkxPQdrsmOrq6KuA')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+<div class="absolute top-3 left-3 flex items-center gap-2">
+<span class="px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md font-label-sm text-label-sm text-primary font-bold shadow-sm">
+              #15
+            </span>
+<span class="px-3 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm">
+              Royal Sanctuary
+            </span>
+</div>
+<div class="absolute top-3 right-3">
+<span class="px-3 py-1 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm flex items-center gap-1.5 shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-white"></span> Occupied
+            </span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 text-white flex justify-between items-end">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-surface-variant/90">Current Guest</span>
+<p class="font-title-md text-title-md font-semibold drop-shadow-sm">Ambassador Aris Thorne</p>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-surface-variant/90">Until Nov 04</span>
+<p class="font-label-sm text-label-sm text-primary-fixed font-medium">Butler Assigned</p>
+</div>
+</div>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between gap-4">
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">$920</span>
+<span class="font-label-sm text-label-sm text-secondary">/ night</span>
+</div>
+<div class="flex items-center gap-3 text-secondary font-label-sm text-label-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">group</span> 6 Guests</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">square_foot</span> 150 m²</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px]">Private Chef Kitchen</span>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px]">15m Lap Pool</span>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px]">Butler Service</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[18px]">verified_user</span>
+<span class="font-label-sm text-label-sm text-on-surface">Housekeeping: Daily Refresh Done</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">Do Not Disturb Off</span>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<button class="flex-1 py-2 rounded-xl bg-surface-container-high text-on-surface hover:bg-surface-variant font-label-sm text-label-sm transition-colors">Edit Room</button>
+<button class="flex-1 py-2 rounded-xl bg-surface-container-high text-on-surface hover:bg-surface-variant font-label-sm text-label-sm transition-colors">Reassign</button>
+<button class="px-3 py-2 rounded-xl bg-primary-container text-on-primary hover:bg-primary font-label-sm text-label-sm transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">receipt_long</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Category Management & Dynamic Pricing Tier Section -->
+<div class="mt-6 p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-6" id="pricing-tiers-section">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary text-[20px]">tune</span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Rate Yield &amp; Occupancy Dynamics</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary">Category Management &amp; Pricing Tiers</h2>
+<p class="font-body-sm text-body-sm text-secondary">Adjust base rack rates, cap maximum guest capacities, and manage weekend surging.</p>
+</div>
+<div class="flex items-center gap-3">
+<div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface">Weekend Surge (+25% Fri-Sun):</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox">
+<div class="w-9 h-5 bg-secondary-fixed-dim peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<button class="px-space-md py-2 bg-secondary-container text-on-secondary-fixed rounded-xl font-label-lg text-label-lg hover:bg-secondary-fixed-dim transition-all">
+            Export Rate Card
+          </button>
+</div>
+</div>
+<!-- Categories Matrix Table -->
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-low rounded-xl text-secondary font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-3.5 px-4 rounded-l-xl">Category Classification</th>
+<th class="py-3.5 px-4">Base Rate (USD)</th>
+<th class="py-3.5 px-4">Active Fleet</th>
+<th class="py-3.5 px-4">Avg Occupancy</th>
+<th class="py-3.5 px-4">Capacity Cap</th>
+<th class="py-3.5 px-4">Surge Multiplier</th>
+<th class="py-3.5 px-4 rounded-r-xl text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 space-y-2">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-4 px-4 font-title-md text-title-md text-on-surface">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary-container text-on-primary flex items-center justify-center font-bold text-xs">OF</div>
+<div>
+<span class="font-semibold block">Oceanfront Pool Cabana</span>
+<span class="font-label-sm text-label-sm text-secondary">Prime beachfront, private plunge pool</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-4 font-body-md text-body-md text-primary font-bold">
+                $680 <span class="text-secondary font-normal font-label-sm text-[12px]">/ night</span>
+</td>
+<td class="py-4 px-4 font-body-md text-body-md text-on-surface">
+                8 Cabanas
+              </td>
+<td class="py-4 px-4">
+<div class="flex items-center gap-2">
+<div class="w-24 bg-surface-container-high rounded-full h-2">
+<div class="bg-primary-container h-2 rounded-full" style="width: 96%"></div>
+</div>
+<span class="font-label-sm text-label-sm font-semibold text-primary">96%</span>
+</div>
+</td>
+<td class="py-4 px-4 font-label-sm text-label-sm text-on-surface">
+                2 Adults (Max 3)
+              </td>
+<td class="py-4 px-4">
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">1.25x Active</span>
+</td>
+<td class="py-4 px-4 text-right">
+<button class="px-3 py-1.5 rounded-xl bg-surface-container-high text-on-surface hover:bg-surface-variant font-label-sm text-label-sm transition-colors">Edit Tier</button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-4 px-4 font-title-md text-title-md text-on-surface">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high text-primary flex items-center justify-center font-bold text-xs">BP</div>
+<div>
+<span class="font-semibold block">Botanical Pavilion</span>
+<span class="font-label-sm text-label-sm text-secondary">Frangipani courtyards, secluded garden showers</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-4 font-body-md text-body-md text-primary font-bold">
+                $490 <span class="text-secondary font-normal font-label-sm text-[12px]">/ night</span>
+</td>
+<td class="py-4 px-4 font-body-md text-body-md text-on-surface">
+                10 Pavilions
+              </td>
+<td class="py-4 px-4">
+<div class="flex items-center gap-2">
+<div class="w-24 bg-surface-container-high rounded-full h-2">
+<div class="bg-primary-container h-2 rounded-full" style="width: 88%"></div>
+</div>
+<span class="font-label-sm text-label-sm font-semibold text-primary">88%</span>
+</div>
+</td>
+<td class="py-4 px-4 font-label-sm text-label-sm text-on-surface">
+                3 Guests
+              </td>
+<td class="py-4 px-4">
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">1.20x Active</span>
+</td>
+<td class="py-4 px-4 text-right">
+<button class="px-3 py-1.5 rounded-xl bg-surface-container-high text-on-surface hover:bg-surface-variant font-label-sm text-label-sm transition-colors">Edit Tier</button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-4 px-4 font-title-md text-title-md text-on-surface">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary-container text-on-primary flex items-center justify-center font-bold text-xs">LO</div>
+<div>
+<span class="font-semibold block">Lagoon Overwater Suite</span>
+<span class="font-label-sm text-label-sm text-secondary">Suspended stilt bungalows, direct water access</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-4 font-body-md text-body-md text-primary font-bold">
+                $890 <span class="text-secondary font-normal font-label-sm text-[12px]">/ night</span>
+</td>
+<td class="py-4 px-4 font-body-md text-body-md text-on-surface">
+                6 Suites
+              </td>
+<td class="py-4 px-4">
+<div class="flex items-center gap-2">
+<div class="w-24 bg-surface-container-high rounded-full h-2">
+<div class="bg-primary-container h-2 rounded-full" style="width: 92%"></div>
+</div>
+<span class="font-label-sm text-label-sm font-semibold text-primary">92%</span>
+</div>
+</td>
+<td class="py-4 px-4 font-label-sm text-label-sm text-on-surface">
+                2 Adults
+              </td>
+<td class="py-4 px-4">
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">1.30x Active</span>
+</td>
+<td class="py-4 px-4 text-right">
+<button class="px-3 py-1.5 rounded-xl bg-surface-container-high text-on-surface hover:bg-surface-variant font-label-sm text-label-sm transition-colors">Edit Tier</button>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-4 px-4 font-title-md text-title-md text-on-surface">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high text-primary flex items-center justify-center font-bold text-xs">CS</div>
+<div>
+<span class="font-semibold block">Cliffside Sanctuary</span>
+<span class="font-label-sm text-label-sm text-secondary">Panoramic elevation, private sunset gazebos</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-4 font-body-md text-body-md text-primary font-bold">
+                $650 <span class="text-secondary font-normal font-label-sm text-[12px]">/ night</span>
+</td>
+<td class="py-4 px-4 font-body-md text-body-md text-on-surface">
+                4 Suites
+              </td>
+<td class="py-4 px-4">
+<div class="flex items-center gap-2">
+<div class="w-24 bg-surface-container-high rounded-full h-2">
+<div class="bg-primary-container h-2 rounded-full" style="width: 85%"></div>
+</div>
+<span class="font-label-sm text-label-sm font-semibold text-primary">85%</span>
+</div>
+</td>
+<td class="py-4 px-4 font-label-sm text-label-sm text-on-surface">
+                4 Guests
+              </td>
+<td class="py-4 px-4">
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">1.25x Active</span>
+</td>
+<td class="py-4 px-4 text-right">
+<button class="px-3 py-1.5 rounded-xl bg-surface-container-high text-on-surface hover:bg-surface-variant font-label-sm text-label-sm transition-colors">Edit Tier</button>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-4 px-4 font-title-md text-title-md text-on-surface">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high text-primary flex items-center justify-center font-bold text-xs">TL</div>
+<div>
+<span class="font-semibold block">Treetop Canopy Loft</span>
+<span class="font-label-sm text-label-sm text-secondary">Banyan suspended suites, open-air stargazing</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-4 font-body-md text-body-md text-primary font-bold">
+                $390 <span class="text-secondary font-normal font-label-sm text-[12px]">/ night</span>
+</td>
+<td class="py-4 px-4 font-body-md text-body-md text-on-surface">
+                4 Lofts
+              </td>
+<td class="py-4 px-4">
+<div class="flex items-center gap-2">
+<div class="w-24 bg-surface-container-high rounded-full h-2">
+<div class="bg-primary-container h-2 rounded-full" style="width: 75%"></div>
+</div>
+<span class="font-label-sm text-label-sm font-semibold text-primary">75%</span>
+</div>
+</td>
+<td class="py-4 px-4 font-label-sm text-label-sm text-on-surface">
+                2 Guests
+              </td>
+<td class="py-4 px-4">
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">1.15x Active</span>
+</td>
+<td class="py-4 px-4 text-right">
+<button class="px-3 py-1.5 rounded-xl bg-surface-container-high text-on-surface hover:bg-surface-variant font-label-sm text-label-sm transition-colors">Edit Tier</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Category Footnote Banner -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col md:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-[24px]">hotel_class</span>
+<div>
+<span class="font-title-md text-title-md text-on-surface font-semibold">Custom Specialty Residences</span>
+<p class="font-body-sm text-body-sm text-secondary">Royal Sanctuary (#15) operates under exclusive private villa pricing ($920/night, uncoupled from tier surge).</p>
+</div>
+</div>
+<button class="px-space-md py-2 rounded-xl bg-surface-container-lowest text-primary font-label-sm text-label-sm hover:bg-surface-container-high transition-colors shadow-sm whitespace-nowrap">
+          Configure Standalone Rates
+        </button>
+</div>
+</div>
+</div>
+<!-- Right Drawer / Modal: Add & Edit Room Form (Verdant Sanctuary Style) -->
+<div class="fixed inset-0 bg-black/40 backdrop-blur-sm z-50 hidden transition-opacity" id="roomDrawerBackdrop">
+<div class="absolute inset-y-0 right-0 w-full max-w-2xl bg-surface-container-lowest shadow-2xl flex flex-col h-full transform transition-transform duration-300">
+<!-- Drawer Header -->
+<div class="p-space-lg bg-surface-container-low flex items-center justify-between">
+<div>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Inventory Management</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-primary mt-1">Configure Cabana / Pavilion</h2>
+</div>
+<button class="p-2 rounded-xl text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" id="closeDrawerBtn">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+</div>
+<!-- Drawer Scrollable Form Content -->
+<div class="flex-1 overflow-y-auto p-space-lg space-y-6">
+<!-- Basic Identification -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div class="sm:col-span-1">
+<label class="block font-label-sm text-label-sm text-secondary uppercase tracking-wider mb-2">Room Number</label>
+<input class="w-full px-3.5 py-2.5 bg-surface rounded-xl text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary shadow-sm" type="text" value="#18">
+</div>
+<div class="sm:col-span-2">
+<label class="block font-label-sm text-label-sm text-secondary uppercase tracking-wider mb-2">Room / Cabana Title</label>
+<input class="w-full px-3.5 py-2.5 bg-surface rounded-xl text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary shadow-sm" type="text" value="Lagoon Horizon Pavilion">
+</div>
+</div>
+<!-- Category & Bed Configuration -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block font-label-sm text-label-sm text-secondary uppercase tracking-wider mb-2">Inventory Category</label>
+<select class="w-full px-3.5 py-2.5 bg-surface rounded-xl text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary shadow-sm">
+<option>Oceanfront Pool Cabana</option>
+<option>Botanical Pavilion</option>
+<option selected="">Lagoon Overwater Suite</option>
+<option>Cliffside Sanctuary</option>
+<option>Treetop Canopy Loft</option>
+<option>Royal Sanctuary Residence</option>
+</select>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-secondary uppercase tracking-wider mb-2">Bed Configuration</label>
+<select class="w-full px-3.5 py-2.5 bg-surface rounded-xl text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary shadow-sm">
+<option selected="">1 King Canopy Bed</option>
+<option>2 Twin Beds</option>
+<option>1 King Bed + 1 Daybed</option>
+<option>2 King Suites (Double Pavilion)</option>
+</select>
+</div>
+</div>
+<!-- Pricing, Capacity & Size -->
+<div class="grid grid-cols-3 gap-4">
+<div>
+<label class="block font-label-sm text-label-sm text-secondary uppercase tracking-wider mb-2">Nightly Base ($)</label>
+<div class="relative">
+<span class="absolute left-3 top-2.5 text-secondary font-label-sm text-label-sm">$</span>
+<input class="w-full pl-7 pr-3 py-2.5 bg-surface rounded-xl text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary shadow-sm" type="number" value="890">
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-secondary uppercase tracking-wider mb-2">Max Guests</label>
+<input class="w-full px-3.5 py-2.5 bg-surface rounded-xl text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary shadow-sm" type="number" value="2">
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-secondary uppercase tracking-wider mb-2">Floor Size (m²)</label>
+<input class="w-full px-3.5 py-2.5 bg-surface rounded-xl text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary shadow-sm" type="number" value="105">
+</div>
+</div>
+<!-- Facilities & Amenities Checklist -->
+<div>
+<label class="block font-label-sm text-label-sm text-secondary uppercase tracking-wider mb-3">Pavilion Facilities &amp; Inclusions</label>
+<div class="grid grid-cols-2 gap-3 p-4 rounded-xl bg-surface-container-low">
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="w-4 h-4 rounded text-primary-container focus:ring-primary" type="checkbox">
+<span class="font-body-sm text-body-sm text-on-surface">Private Plunge Pool</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="w-4 h-4 rounded text-primary-container focus:ring-primary" type="checkbox">
+<span class="font-body-sm text-body-sm text-on-surface">High-Speed Wi-Fi (Mesh)</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="w-4 h-4 rounded text-primary-container focus:ring-primary" type="checkbox">
+<span class="font-body-sm text-body-sm text-on-surface">Outdoor Rain Shower</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="w-4 h-4 rounded text-primary-container focus:ring-primary" type="checkbox">
+<span class="font-body-sm text-body-sm text-on-surface">Artisanal Espresso Bar</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="w-4 h-4 rounded text-primary-container focus:ring-primary" type="checkbox">
+<span class="font-body-sm text-body-sm text-on-surface">Climate Air Conditioning</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="w-4 h-4 rounded text-primary-container focus:ring-primary" type="checkbox">
+<span class="font-body-sm text-body-sm text-on-surface">Private Teak Sun Deck</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input class="w-4 h-4 rounded text-primary-container focus:ring-primary" type="checkbox">
+<span class="font-body-sm text-body-sm text-on-surface">Dedicated Butler Service</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input class="w-4 h-4 rounded text-primary-container focus:ring-primary" type="checkbox">
+<span class="font-body-sm text-body-sm text-on-surface">Glass Viewing Floor</span>
+</label>
+</div>
+</div>
+<!-- Image Gallery Dropzone -->
+<div>
+<label class="block font-label-sm text-label-sm text-secondary uppercase tracking-wider mb-2">Pavilion Gallery Photos</label>
+<div class="p-6 rounded-xl bg-surface-container-low text-center flex flex-col items-center justify-center cursor-pointer hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-primary text-[36px] mb-2">cloud_upload</span>
+<p class="font-title-md text-title-md text-on-surface font-semibold">Drop high-res pavilion images here</p>
+<p class="font-body-sm text-body-sm text-secondary mt-1">Supports JPG, WEBP, PNG up to 15MB each (16:10 ratio recommended)</p>
+</div>
+<!-- Image Thumbnails Strip -->
+<div class="grid grid-cols-4 gap-2 mt-3">
+<div class="relative h-16 rounded-lg overflow-hidden group">
+<div class="w-full h-full bg-cover bg-center" data-alt="Overwater deck with loungers looking into tropical sunset" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDN5rxFNewxXIg4wIXgVvMWn6_p7oNjALok1DLg0dYXNJq9eN1Vs0EO8cxAri-p_CzVgDnmP7zG9_Llt0HOI8xEtH11tkxo8sg3ZG_zD6h7kNzrphOIBkN1H4gy4UY3xfmKhU-aN-wbGXnR1ZbL7HA3qFH50ml1mVKR8M0qNP2AVmI1WAXL9r_n6jGUekqe7YbRbjp9-DRLpjvarQqHRxFQHKMnLXU0JurmHjvc7qI')"></div>
+<button class="absolute inset-0 bg-black/40 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+<div class="relative h-16 rounded-lg overflow-hidden group">
+<div class="w-full h-full bg-cover bg-center" data-alt="Luxury canopy king bedroom with linen drapery" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBrcIN7ZLTgYmHmmH3as4gzui1VYd7xHzNhNUDJWMvENAzyOTxhe-2HyY7FTKwZ7zgYMEs7CXSBF45fXbpgbQiCIzP-oEcc11ARuAyV7kr4E2OlXaYtgx7rH-xxaOmNU_zFYKDWLXNYoe1I4_6F5Lrh_JVd1jQ0ZVw9TibcOEuVtIQPSpJsb8bBnQQCt7O8N5mkIkDIQinnT7aVwOUglXA3uZfZ6HnQAqzYjcZl9sw')"></div>
+<button class="absolute inset-0 bg-black/40 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+<div class="relative h-16 rounded-lg overflow-hidden group">
+<div class="w-full h-full bg-cover bg-center" data-alt="Sunlit terrazzo stone bathroom with soaking tub and lush green tropical backdrop" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC36ckqi3PGQbaSCSQ20Glkt72bOjLxduodUMVJYo9sP_Z_uhsJuwIdW2dCbt4sJj-r6SUhWF5VsC8uGjbOT4AlA8ouK2yWHI41d7ZEAFJf9xGob-ny7ktmF4SzGU6eFwdy6jD8moVXISKx-BSMOgRbUz1tggYSoJ7xc61WQwOWCqb-ulF-WF5vJgeGcpEoA8oBwqf3diqiEjYEXmSg--MDQcW_T6fbxu-MfhXzcvc')"></div>
+<button class="absolute inset-0 bg-black/40 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+<div class="h-16 rounded-lg bg-surface-container flex items-center justify-center text-secondary hover:text-on-surface cursor-pointer">
+<span class="material-symbols-outlined text-[20px]">add_photo_alternate</span>
+</div>
+</div>
+</div>
+<!-- Operational Status Toggle -->
+<div>
+<label class="block font-label-sm text-label-sm text-secondary uppercase tracking-wider mb-2">Operational Availability</label>
+<div class="grid grid-cols-2 gap-3">
+<label class="p-3 rounded-xl bg-surface-container-low flex items-center gap-3 cursor-pointer">
+<input checked="" class="text-primary-container" name="availability_status" type="radio">
+<div>
+<span class="font-title-md text-title-md text-on-surface block font-semibold">Active In Fleet</span>
+<span class="font-label-sm text-label-sm text-secondary">Bookable for all reservation channels</span>
+</div>
+</label>
+<label class="p-3 rounded-xl bg-surface-container-low flex items-center gap-3 cursor-pointer">
+<input class="text-primary-container" name="availability_status" type="radio">
+<div>
+<span class="font-title-md text-title-md text-on-surface block font-semibold">Maintenance Hold</span>
+<span class="font-label-sm text-label-sm text-secondary">Blocked from engine &amp; channel managers</span>
+</div>
+</label>
+</div>
+</div>
+</div>
+<!-- Drawer Footer Actions -->
+<div class="p-space-lg bg-surface-container-low flex items-center justify-between">
+<button class="flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-error hover:bg-error-container/30 transition-colors font-label-lg text-label-lg" id="deleteRoomBtn">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+<span>Delete Room</span>
+</button>
+<div class="flex items-center gap-3">
+<button class="px-space-md py-2.5 rounded-xl bg-surface-container-high text-on-surface font-label-lg text-label-lg hover:bg-surface-variant transition-colors" id="cancelDrawerBtn">
+            Cancel
+          </button>
+<button class="px-space-lg py-2.5 rounded-xl bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-all shadow-md" id="saveRoomBtn">
+            Save Pavilion Details
+          </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Bulk Status Update Modal Dialog -->
+<div class="fixed inset-0 bg-black/40 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4" id="bulkUpdateModal">
+<div class="bg-surface-container-lowest rounded-xl max-w-md w-full p-space-lg shadow-2xl flex flex-col gap-5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[22px]">checklist</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Bulk Status Update</h3>
+</div>
+<button class="text-secondary hover:text-on-surface" id="closeBulkModalBtn">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+        Apply a simultaneous operational change to multiple cabanas or mark whole wings as inspected.
+      </p>
+<div class="space-y-3">
+<div>
+<label class="block font-label-sm text-label-sm text-secondary uppercase tracking-wider mb-1">Target Wing / Category</label>
+<select class="w-full px-3 py-2 bg-surface rounded-xl text-on-surface font-body-sm text-body-sm">
+<option>All Oceanfront Pool Cabanas (8 units)</option>
+<option>All Botanical Pavilions (10 units)</option>
+<option>All Lagoon Overwater Suites (6 units)</option>
+<option>All Cliffside Suites (4 units)</option>
+<option>Entire Resort Fleet (32 units)</option>
+</select>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-secondary uppercase tracking-wider mb-1">Assign State</label>
+<select class="w-full px-3 py-2 bg-surface rounded-xl text-on-surface font-body-sm text-body-sm">
+<option>Housekeeping: Turn-down Complete &amp; Clean</option>
+<option>Housekeeping: Priority Inspection Scheduled</option>
+<option>Operational: Active Instant Available</option>
+<option>Engineering: Scheduled Routine Maintenance</option>
+</select>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-secondary uppercase tracking-wider mb-1">Internal Note (Optional)</label>
+<input class="w-full px-3 py-2 bg-surface rounded-xl text-on-surface font-body-sm text-body-sm" placeholder="e.g. Afternoon shift batch turn-down completed." type="text">
+</div>
+</div>
+<div class="flex items-center justify-end gap-3 pt-2">
+<button class="px-4 py-2 rounded-xl bg-surface-container-high text-on-surface font-label-lg text-label-lg" id="cancelBulkBtn">Cancel</button>
+<button class="px-5 py-2 rounded-xl bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-all" id="applyBulkBtn">Apply to Units</button>
+</div>
+</div>
+</div>
+<script>
+    // Micro-interactions and Drawer State Controller
+    const openDrawerBtn = document.getElementById('openDrawerBtn');
+    const closeDrawerBtn = document.getElementById('closeDrawerBtn');
+    const cancelDrawerBtn = document.getElementById('cancelDrawerBtn');
+    const roomDrawerBackdrop = document.getElementById('roomDrawerBackdrop');
+    const deleteRoomBtn = document.getElementById('deleteRoomBtn');
+    const saveRoomBtn = document.getElementById('saveRoomBtn');
+
+    function openDrawer() {
+      roomDrawerBackdrop.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeDrawer() {
+      roomDrawerBackdrop.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    if (openDrawerBtn) openDrawerBtn.addEventListener('click', openDrawer);
+    if (closeDrawerBtn) closeDrawerBtn.addEventListener('click', closeDrawer);
+    if (cancelDrawerBtn) cancelDrawerBtn.addEventListener('click', closeDrawer);
+
+    if (roomDrawerBackdrop) {
+      roomDrawerBackdrop.addEventListener('click', (e) => {
+        if (e.target === roomDrawerBackdrop) {
+          closeDrawer();
+        }
+      });
+    }
+
+    if (deleteRoomBtn) {
+      deleteRoomBtn.addEventListener('click', () => {
+        if (confirm('Are you sure you want to remove this room from the active inventory catalog? Existing historical folios will remain archived.')) {
+          closeDrawer();
+        }
+      });
+    }
+
+    if (saveRoomBtn) {
+      saveRoomBtn.addEventListener('click', () => {
+        const originalText = saveRoomBtn.innerText;
+        saveRoomBtn.innerText = 'Syncing...';
+        setTimeout(() => {
+          saveRoomBtn.innerText = originalText;
+          closeDrawer();
+        }, 500);
+      });
+    }
+
+    // Scroll to pricing tiers smoothly
+    const scrollToTiersBtn = document.getElementById('scrollToTiersBtn');
+    if (scrollToTiersBtn) {
+      scrollToTiersBtn.addEventListener('click', () => {
+        const target = document.getElementById('pricing-tiers-section');
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    }
+
+    // Bulk status update modal toggles
+    const openBulkUpdateBtn = document.getElementById('openBulkUpdateBtn');
+    const bulkUpdateModal = document.getElementById('bulkUpdateModal');
+    const closeBulkModalBtn = document.getElementById('closeBulkModalBtn');
+    const cancelBulkBtn = document.getElementById('cancelBulkBtn');
+    const applyBulkBtn = document.getElementById('applyBulkBtn');
+
+    function toggleBulkModal(show) {
+      if (show) {
+        bulkUpdateModal.classList.remove('hidden');
+      } else {
+        bulkUpdateModal.classList.add('hidden');
+      }
+    }
+
+    if (openBulkUpdateBtn) openBulkUpdateBtn.addEventListener('click', () => toggleBulkModal(true));
+    if (closeBulkModalBtn) closeBulkModalBtn.addEventListener('click', () => toggleBulkModal(false));
+    if (cancelBulkBtn) cancelBulkBtn.addEventListener('click', () => toggleBulkModal(false));
+    if (applyBulkBtn) {
+      applyBulkBtn.addEventListener('click', () => {
+        applyBulkBtn.innerText = 'Updating...';
+        setTimeout(() => {
+          applyBulkBtn.innerText = 'Apply to Units';
+          toggleBulkModal(false);
+        }, 400);
+      });
+    }
+  </script>
+</div></main></div>
+
+</body></html>

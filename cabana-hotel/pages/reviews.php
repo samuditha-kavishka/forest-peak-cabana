@@ -1,0 +1,2 @@
+<section class="container content-hero"><span class="kicker">Guest Stories</span><h1>Words from Our Sanctuary</h1></section>
+<section class="container review-grid"><?php foreach(db()->query("SELECT * FROM reviews WHERE status='Published' ORDER BY id")->fetchAll() as $r): ?><article><div class="stars"><?= str_repeat('★',(int)$r['rating']) ?></div><p>“<?= htmlspecialchars($r['review']) ?>”</p><strong><?= htmlspecialchars($r['guest_name']) ?></strong><small><?= htmlspecialchars($r['location']) ?></small></article><?php endforeach; ?></section>

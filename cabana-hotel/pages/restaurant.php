@@ -1,0 +1,2 @@
+<section class="container content-hero"><span class="kicker">Dining at the Cove</span><h1>Island Flavors,<br>Quietly Served</h1><p>Our kitchen follows the coast and seasons, sourcing from local growers and fishing families.</p></section>
+<section class="container split restaurant-grid"><img src="assets/images/13_veranda_restaurant_ocean_pavilion.jpg" alt="Restaurant terrace"><div><h2>The Veranda</h2><p>Open-air breakfasts, sunset suppers, and private garden dining beneath the palms.</p><a class="button button-primary" href="?page=contact">Reserve a Table</a></div></section>
