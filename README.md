@@ -530,6 +530,7 @@ The following are possible future enhancements and are not currently implemented
 
 **Project:** Forest Peak Cabana
 
+
 **Project Type:** Resort Booking Management System
 
 **Technology:** PHP, MySQL, HTML, CSS, and JavaScript
